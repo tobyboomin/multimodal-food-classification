@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+Pillow
+torch
+torchvision
+sentence-transformers
+scikit-learn
+tqdm
+joblib
